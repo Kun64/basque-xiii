@@ -45,13 +45,13 @@
             "titre": "Last match",
             "victoire": "Victory",
             "defaite": "Defeat",
-            "dateLieu": "October 31 — Away",
+            "dateLieu": "November 15 — Away",
             "resume": "Match summary →"
         },
         "prochainsMatchs": {
             "titre": "Next matches",
-            "dateLieu1": "November 15 — Away",
-            "dateLieu2": "November 29 — Biarritz"
+            "dateLieu1": "November 29 — St Pée sur Nivelle",
+            "dateLieu2": "December 13 — Biarritz"
         },
         "reseaux": {
             "titre": "Follow us",

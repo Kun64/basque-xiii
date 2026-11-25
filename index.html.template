@@ -91,13 +91,13 @@
           <div class="flex items-center justify-between mb-4">
             <div>
               <p class="text-sm text-gray-500" data-i18n="hero.dernierMatch.titre"></p>
-              <p class="font-bold mt-1">Toulouse Jules Julien <span class="text-red-700">16 - 12</span> <span class="text-red-700">Basque </span><span class="text-green-700">XIII</span></p>
+              <p class="font-bold mt-1">Valentine <span class="text-green-700">14 - 20</span> <span class="text-red-700">Basque </span><span class="text-green-700">XIII</span></p>
               <p class="text-sm text-gray-500 mt-1" data-i18n="hero.dernierMatch.dateLieu"></p>
             </div>
-            <span class="bg-red-700 text-white text-xs font-bold px-3 py-1 rounded-lg" data-i18n="hero.dernierMatch.defaite"></span>
+            <span class="bg-green-700 text-white text-xs font-bold px-3 py-1 rounded-lg" data-i18n="hero.dernierMatch.victoire"></span>
           </div>
           <div class="border-t pt-3 text-sm text-gray-700">
-            <button class="font-semibold hover:text-green-700" data-resume="resumes/saison2627/toulouseA.html" data-i18n="hero.dernierMatch.resume"></button>
+            <button class="font-semibold hover:text-green-700" data-resume="resumes/saison2627/valentinesA.html" data-i18n="hero.dernierMatch.resume"></button>
           </div>
         </div>
 
@@ -106,9 +106,9 @@
           <div class="flex items-center justify-between mb-4">
             <div>
               <p class="text-sm text-gray-500" data-i18n="hero.prochainsMatchs.titre"></p>
-              <p class="font-bold mt-1">Valentines Comminges XIII vs <span class="text-red-700">Basque </span><span class="text-green-700">XIII</span></p>
-              <p class="text-sm text-gray-500 mt-1" data-i18n="hero.prochainsMatchs.dateLieu1"></p>
               <p class="font-bold mt-1"><span class="text-red-700">Basque </span><span class="text-green-700">XIII</span> vs Bègles / La Réole</p>
+              <p class="text-sm text-gray-500 mt-1" data-i18n="hero.prochainsMatchs.dateLieu1"></p>
+              <p class="font-bold mt-1"><span class="text-red-700">Basque </span><span class="text-green-700">XIII</span> vs Lescure 2</p>
               <p class="text-sm text-gray-500 mt-1" data-i18n="hero.prochainsMatchs.dateLieu2"></p>
             </div>
           </div>

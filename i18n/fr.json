@@ -45,13 +45,13 @@
             "titre": "Dernier match",
             "victoire": "Victoire",
             "defaite": "Défaite",
-            "dateLieu": "Samedi 31 Octobre — Extérieur",
+            "dateLieu": "15 Novembre — Extérieur",
             "resume": "Voir le résumé du match →"
         },
         "prochainsMatchs": {
             "titre": "Prochains matchs",
-            "dateLieu1": "15 Novembre — Extérieur",
-            "dateLieu2": "29 Novembre — Biarritz"
+            "dateLieu1": "29 Novembre — St Pée sur Nivelle",
+            "dateLieu2": "13 Décembre — Biarritz"
         },
         "reseaux": {
             "titre": "Suivez-nous",

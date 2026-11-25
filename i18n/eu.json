@@ -44,14 +44,14 @@
         "dernierMatch": {
             "titre": "Azken partida",
             "victoire": "Garaipena",
-            "defaite": "Garaitu",
-            "dateLieu": "Urriak 31 — Kanpoan",
+            "defaite": "Galtze",
+            "dateLieu": "Azaroak 15 — Kanpoan",
             "resume": "Partidaren laburpena →"
         },
         "prochainsMatchs": {
             "titre": "Hurrengo partidak",
-            "dateLieu1": "Azaroak 15 — Kanpoan",
-            "dateLieu2": "Azaroak 29 — Miarritze"
+            "dateLieu1": "Azaroak 29 — Senpere",
+            "dateLieu2": "Abenduak 13 — Miarritze"
         },
         "reseaux": {
             "titre": "Segi gaitzazue",
