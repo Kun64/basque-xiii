@@ -67,6 +67,10 @@ function initLoadableModal(modalId, boxId, contentId, closeBtnId, dataAttr, erro
 
   if (!modal || !box || !content || !closeBtn) return;
 
+  if (dataAttr === "data-resume") {
+    initResumeTabs(content);
+  }
+
   // Ouvrir la modal via boutons avec data-*
   document.querySelectorAll(`[${dataAttr}]`).forEach(btn => {
     btn.addEventListener("click", async () => {
@@ -82,6 +86,28 @@ function initLoadableModal(modalId, boxId, contentId, closeBtnId, dataAttr, erro
   closeBtn.addEventListener("click", handleCloseModal);
   modal.addEventListener("click", e => {
     if (e.target === modal) handleCloseModal();
+  });
+}
+
+function initResumeTabs(content) {
+  content.addEventListener("click", event => {
+    const selectedTab = event.target.closest("[data-resume-tab]");
+    if (!selectedTab || !content.contains(selectedTab)) return;
+
+    content.querySelectorAll("[data-resume-tab]").forEach(tab => {
+      const isSelected = tab === selectedTab;
+      tab.setAttribute("aria-selected", String(isSelected));
+      tab.setAttribute("tabindex", isSelected ? "0" : "-1");
+      tab.classList.toggle("border-green-700", isSelected);
+      tab.classList.toggle("text-green-700", isSelected);
+      tab.classList.toggle("font-semibold", isSelected);
+      tab.classList.toggle("border-transparent", !isSelected);
+      tab.classList.toggle("text-gray-500", !isSelected);
+    });
+
+    content.querySelectorAll("[data-resume-panel]").forEach(panel => {
+      panel.classList.toggle("hidden", panel.id !== selectedTab.getAttribute("aria-controls"));
+    });
   });
 }
 

@@ -25,33 +25,17 @@
     "hero": {
         "titre": "Basque XIII — Harrotasuna eta grina",
         "sousTitre": "Hats berri bat XIIIko errugbiarentzat lurraldean, garatzeko gogoarekin.",
-        "entrainements": {
-            "titre": "Entrenamenduak",
-            "texte1": "Asteazken guziz — 19:00 - 21:00",
-            "texte2": "Ostiral guziz — 19:00 - 21:00",
-            "texte3": "Avenue Abbé Cestac, 64600 ANGLET"
-        },
-        "recrutement": {
-            "titre": "Engaia zaitez",
-            "texte1": "Lehen taldea",
-            "texte2": "18 urtetik goiti"
-        },
-        "partenaires": {
-            "titre": "Partaideak",
-            "texte1": "Proiektua sostengatu",
-            "texte2": "Partaidetza eta mezenasgoa"
-        },
         "dernierMatch": {
             "titre": "Azken partida",
             "victoire": "Garaipena",
             "defaite": "Galtze",
-            "dateLieu": "Azaroak 15 — Kanpoan",
+            "dateLieu": "Azaroak 29 — Senpere",
             "resume": "Partidaren laburpena →"
         },
         "prochainsMatchs": {
             "titre": "Hurrengo partidak",
-            "dateLieu1": "Azaroak 29 — Senpere",
-            "dateLieu2": "Abenduak 13 — Miarritze"
+            "dateLieu1": "Abenduak 13 — Miarritze",
+            "dateLieu2": "Urtarrilak 17 — Kanpoan"
         },
         "reseaux": {
             "titre": "Segi gaitzazue",
@@ -140,6 +124,11 @@
         "penalites": "zigor kolpea",
         "drop": "dropa",
         "affiche": "Kartela : Jérôme Pradet",
-        "affiches": "Kartelak : Jérôme Pradet"
+        "affiches": "Kartelak : Jérôme Pradet",
+        "onglets": {
+            "resume": "Laburpena",
+            "commentaires": "Iruzkinak"
+        },
+        "commentairesACompleter": "Partidaren kontakizuna hemen gehituko da."
     }
 }

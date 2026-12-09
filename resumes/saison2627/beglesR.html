@@ -1,3 +1,11 @@
+<div role="tablist" aria-label="Sections du résumé" class="flex border-b border-gray-200 mb-5 pr-8">
+    <button id="resume-tab-summary" type="button" role="tab" aria-selected="true" aria-controls="resume-panel-summary" tabindex="0" data-resume-tab
+        class="border-b-2 border-green-700 px-4 py-2 font-semibold text-green-700" data-i18n="resume.onglets.resume"></button>
+    <button id="resume-tab-comments" type="button" role="tab" aria-selected="false" aria-controls="resume-panel-comments" tabindex="-1" data-resume-tab
+        class="border-b-2 border-transparent px-4 py-2 text-gray-500 hover:text-green-700" data-i18n="resume.onglets.commentaires"></button>
+</div>
+
+<div id="resume-panel-summary" role="tabpanel" aria-labelledby="resume-tab-summary" data-resume-panel>
 <div class="text-center mb-4">
     <h2 class="text-2xl font-bold" data-i18n="resume.titre"></h2>
     <p class="text-gray-500"><span data-i18n="resume.mt"></span> : —</p>
@@ -23,4 +31,10 @@
         <h4 class="text-lg font-semibold mb-2 text-gray-700">Basque XIII</h4>
         <ul class="space-y-1 text-gray-700 text-sm sm:text-base"></ul>
     </div>
+</div>
+</div>
+
+<div id="resume-panel-comments" role="tabpanel" aria-labelledby="resume-tab-comments" data-resume-panel class="hidden">
+    <!-- Ajoutez le fil du match ci-dessous, sous forme d'un ou plusieurs paragraphes. -->
+    <p class="text-gray-500 italic" data-i18n="resume.commentairesACompleter"></p>
 </div>

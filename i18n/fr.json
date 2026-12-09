@@ -25,33 +25,17 @@
     "hero": {
         "titre": "Basque XIII — Fierté et combativité",
         "sousTitre": "Un nouveau souffle pour le rugby à XIII dans la région, avec une volonté de se développer.",
-        "entrainements": {
-            "titre": "Entraînements",
-            "texte1": "Tous les mercredis — 19h00 - 21h00",
-            "texte2": "Tous les vendredis — 19h00 - 21h00",
-            "texte3": "Avenue Abbé Cestac, 64600 ANGLET"
-        },
-        "recrutement": {
-            "titre": "Recrutement",
-            "texte1": "Équipe sénior",
-            "texte2": "À partir de 18 ans"
-        },
-        "partenaires": {
-            "titre": "Partenaires",
-            "texte1": "Soutenez le projet",
-            "texte2": "Sponsoring et mécénat"
-        },
         "dernierMatch": {
             "titre": "Dernier match",
             "victoire": "Victoire",
             "defaite": "Défaite",
-            "dateLieu": "15 Novembre — Extérieur",
+            "dateLieu": "29 Novembre — St Pée sur Nivelle",
             "resume": "Voir le résumé du match →"
         },
         "prochainsMatchs": {
             "titre": "Prochains matchs",
-            "dateLieu1": "29 Novembre — St Pée sur Nivelle",
-            "dateLieu2": "13 Décembre — Biarritz"
+            "dateLieu1": "12 Décembre — Biarritz",
+            "dateLieu2": "17 Janvier — Extérieur"
         },
         "reseaux": {
             "titre": "Suivez-nous",
@@ -140,6 +124,11 @@
         "penalites": "pénalités",
         "drop": "drop",
         "affiche": "Affiche : Jérôme Pradet",
-        "affiches": "Affiches : Jérôme Pradet"
+        "affiches": "Affiches : Jérôme Pradet",
+        "onglets": {
+            "resume": "Résumé",
+            "commentaires": "Commentaires"
+        },
+        "commentairesACompleter": "Le fil du match sera ajouté ici."
     }
 }

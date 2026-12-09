@@ -1,26 +1,141 @@
-<div class="text-center mb-4">
-    <h2 class="text-2xl font-bold" data-i18n="resume.titre"></h2>
-    <p class="text-gray-500"><span data-i18n="resume.mt"></span> : —</p>
+<div role="tablist" aria-label="Sections du résumé" class="flex border-b border-gray-200 mb-5 pr-8">
+    <button id="resume-tab-summary" type="button" role="tab" aria-selected="true" aria-controls="resume-panel-summary"
+        tabindex="0" data-resume-tab class="border-b-2 border-green-700 px-4 py-2 font-semibold text-green-700"
+        data-i18n="resume.onglets.resume"></button>
+    <button id="resume-tab-comments" type="button" role="tab" aria-selected="false"
+        aria-controls="resume-panel-comments" tabindex="-1" data-resume-tab
+        class="border-b-2 border-transparent px-4 py-2 text-gray-500 hover:text-green-700"
+        data-i18n="resume.onglets.commentaires"></button>
 </div>
 
-<div class="flex justify-between items-center mb-6">
-    <div class="flex flex-col items-center w-1/2">
-        <h3 class="text-xl font-semibold">Basque XIII</h3>
-        <p class="text-3xl font-bold text-gray-500">—</p>
+<div id="resume-panel-summary" role="tabpanel" aria-labelledby="resume-tab-summary" data-resume-panel>
+    <div class="text-center mb-4">
+        <h2 class="text-2xl font-bold" data-i18n="resume.titre"></h2>
+        <p class="text-gray-500"><span data-i18n="resume.mt"></span> : 10 - 12</p>
     </div>
-    <div class="flex flex-col items-center w-1/2">
-        <h3 class="text-xl font-semibold">Bègles / La Réole</h3>
-        <p class="text-3xl font-bold text-gray-500">—</p>
+
+    <div class="flex justify-between items-center mb-6">
+        <div class="flex flex-col items-center w-1/2">
+            <h3 class="text-xl font-semibold">Basque XIII</h3>
+            <p class="text-3xl font-bold text-green-500">36</p>
+        </div>
+        <div class="flex flex-col items-center w-1/2">
+            <h3 class="text-xl font-semibold">Bègles / La Réole</h3>
+            <p class="text-3xl font-bold text-red-500">16</p>
+        </div>
+    </div>
+
+    <div class="grid grid-cols-2 gap-4">
+        <div>
+            <h4 class="text-lg font-semibold mb-2 text-green-700">Basque XIII</h4>
+            <ul class="space-y-1 text-gray-700 text-sm sm:text-base">
+                <li class="flex"><img src="images/ballon-rugby.png" class="h-4 w-auto mt-1 mr-2"> 4' - P.GRAND</li>
+                <li class="flex"><img src="images/ballon-rugby.png" class="h-4 w-auto mt-1 mr-2"> 31' - D.LATAMBAS</li>
+                <li class="flex"><img src="images/ballon-rugby.png" class="h-4 w-auto mt-1 mr-2"> 44' - P.PEREBOSCH</li>
+                <li class="flex"><img src="images/ballon-rugby.png" class="h-4 w-auto mt-1 mr-2"> 50' - B.MALLET</li>
+                <li class="flex"><img src="images/ballon-rugby.png" class="h-4 w-auto mt-1 mr-2"> 60' - L.BAREYGT</li>
+                <li class="flex"><img src="images/ballon-rugby.png" class="h-4 w-auto mt-1 mr-2"> 70' - E.WASCHE</li>
+                <li class="flex"><img src="images/ballon-rugby.png" class="h-4 w-auto mt-1 mr-2"> 75' - N.AMAURY</li>
+                <li class="flex"><img src="images/ballon-rugby.png" class="h-4 w-auto mt-1 mr-2"> 77' - S.DEDUIT</li>
+                <li class="flex items-start gap-2"><img src="images/poteaux-rugby.png"
+                        class="h-5 w-4 mt-1 flex-shrink-0">
+                    <span class="block">2 <span data-i18n="resume.transfos"></span>: J.ROCA</span>
+                </li>
+            </ul>
+        </div>
+        <div>
+            <h4 class="text-lg font-semibold mb-2 text-red-700">Bègles / La Réole</h4>
+            <ul class="space-y-1 text-gray-700 text-sm sm:text-base">
+                <li class="flex"><img src="images/ballon-rugby.png" class="h-4 w-auto mt-1 mr-2"> 4' - P.IRUJO</li>
+                <li class="flex"><img src="images/ballon-rugby.png" class="h-4 w-auto mt-1 mr-2"> 35' - M.RICHET</li>
+                <li class="flex"><img src="images/ballon-rugby.png" class="h-4 w-auto mt-1 mr-2"> 46' - T.GUITTARD</li>
+                <li class="flex items-start gap-2"><img src="images/poteaux-rugby.png"
+                        class="h-5 w-4 mt-1 flex-shrink-0">
+                    <span class="block">2 <span data-i18n="resume.transfos"></span>: M.RICHET</span>
+                </li>
+            </ul>
+        </div>
     </div>
 </div>
 
-<div class="grid grid-cols-2 gap-4">
-    <div>
-        <h4 class="text-lg font-semibold mb-2 text-gray-700">Basque XIII</h4>
-        <ul class="space-y-1 text-gray-700 text-sm sm:text-base"></ul>
-    </div>
-    <div>
-        <h4 class="text-lg font-semibold mb-2 text-gray-700">Bègles / La Réole</h4>
-        <ul class="space-y-1 text-gray-700 text-sm sm:text-base"></ul>
+<div id="resume-panel-comments" role="tabpanel" aria-labelledby="resume-tab-comments" data-resume-panel class="hidden">
+    <p class="text-gray-800 font-bold">BASQUE XIII FRAPPE FORT EN SECONDE PÉRIODE ET S'EMPARE DE LA DEUXIÈME PLACE !</p>
+    <div class="space-y-4 text-gray-700 leading-relaxed mt-4">
+        <p>Une belle journée de rugby à XIII à Saint-Pée-sur-Nivelle ! Devant près de 300 spectateurs, Basque XIII a
+        parfaitement réussi son déplacement délocalisé en s'imposant 36 à 16 face à La Réole Bègles XIII. Menés à la
+        pause, les Rouge et Vert ont livré une seconde période de grande qualité pour finalement signer une belle
+        victoire. Un succès qui leur permet de s'emparer de la deuxième place de la poule Ouest au terme des matchs
+        aller.</p>
+
+        <p class="text-gray-800 font-bold">Une première période disputée</p>
+
+        <p>Dans des conditions météorologiques difficiles, sous la pluie et sur un terrain particulièrement gras, mais
+        bénéficiant d'une magnifique pelouse, les deux formations ont dû composer avec un ballon glissant et des
+        conditions de jeu exigeantes.</p>
+
+        <p>Les Basques ne tardent pas à entrer dans leur match. Dès la 4e minute, le talonneur Paul Grand profite d'un
+        ballon au ras du tenu pour inscrire le premier essai de la rencontre.</p>
+
+        <p>Malgré une occupation territoriale favorable, les Rouge et Vert peinent ensuite à concrétiser leur domination.
+        Les fautes directes se multiplient, notamment en raison des difficultés de manipulation d'un ballon rendu
+        glissant par la pluie.</p>
+
+        <p>Les Girondins en profitent à la 24e minute. À la suite d'un beau mouvement collectif, leur centre trouve la
+        faille et inscrit un essai transformé. La Réole Bègles reprend alors les commandes (6-4).</p>
+
+        <p>La réaction basque ne se fait pas attendre. Sur une belle combinaison entre les demis Perebosch et Latambas,
+        Basque XIII retrouve le chemin de l'en-but. Julien Roca transforme et permet aux siens de reprendre l'avantage
+        (10-6).</p>
+
+        <p>Mais juste avant la pause, le deuxième ligne girondin, également buteur, intercepte un ballon et file entre les
+        poteaux. Il transforme lui-même son essai.</p>
+
+        <p>Les deux équipes regagnent les vestiaires sur le score de 12 à 10 en faveur de La Réole Bègles XIII.</p>Les deux équipes regagnent les vestiaires sur le score de 12 à 10 en faveur de La Réole Bègles XIII.
+
+        <p class="text-gray-800 font-bold">Une seconde période tout en maîtrise</p>
+        
+        <p>De retour sur le terrain, les Basques affichent un tout autre visage. Déterminés, ils ont notamment à cœur de
+        rendre une belle copie aux nombreux supporters senpérés, venus découvrir pour certains les spécificités du rugby
+        à XIII.</p>
+
+        <p>Les actions deviennent plus fluides, les enchaînements gagnent en précision et l'animation offensive prend une
+        autre dimension.</p>
+
+        <p>À l'ouverture, Perebosch impulse de belles offensives, parfaitement soutenu par son arrière Louis Bareyt. Les
+        Rouge et Vert prennent progressivement le contrôle de la rencontre et trouvent à six reprises le chemin de
+        l'en-but au cours de cette seconde période.</p>
+
+        <p>L'apport du banc basque se révèle également déterminant. Les rotations permettent de conserver de l'intensité,
+        de la fraîcheur et un rythme soutenu face à des Girondins qui peinent désormais à contenir les offensives
+        locales.</p>
+
+        <p>À la 60e minute, Louis Bareyt vient ponctuer cette belle prestation offensive d'une superbe percée qui lui
+        permet d'inscrire un nouvel essai.</p>
+
+        <p>Seul petit bémol de cette rencontre, les conditions de jeu particulièrement humides auront compliqué la tâche du
+        buteur Julien Roca, qui ne convertira que deux transformations sur huit tentatives.</p>
+
+        <p>Au coup de sifflet final, le tableau d'affichage confirme la domination basque : 36 à 16 !</p>
+
+        <p class="text-gray-800 font-bold">Une belle journée de rugby à XIII et une deuxième place à la clé !</p>
+
+        <p>Au-delà du résultat sportif, cette rencontre aura été une véritable réussite populaire. Avec près de 300
+        spectateurs, un accueil chaleureux du SPUC et une belle pelouse malgré une météo capricieuse, le club biarrot a
+        pleinement réussi son pari en délocalisant cette rencontre à Saint-Pée-sur-Nivelle.</p>
+
+        <p>Une belle occasion de faire découvrir le rugby à XIII à un nouveau public et de poursuivre le développement de
+        notre discipline au cœur du Pays Basque.</p>
+
+        <p>Sur le plan sportif, cette victoire prend également une importance particulière. À la suite de la défaite de
+        Gratentour chez le leader toulousain, Basque XIII s'empare de la deuxième place de la poule Ouest au terme des
+        matchs aller.</p>
+
+        <p>Une position encourageante qui récompense le travail du groupe et confirme les ambitions des Rouge et Vert pour
+        la suite du championnat.</p>
+
+        <p>Un grand merci aux acteurs locaux, au club de Saint-Pée-sur-Nivelle et aux supporters pour leur accueil et leur
+        présence.</p>
+
+        <p>Une belle journée de rugby à XIII, une belle victoire et une deuxième place pour Basque XIII !</p>
     </div>
 </div>

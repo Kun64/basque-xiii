@@ -25,33 +25,17 @@
     "hero": {
         "titre": "Basque XIII — Pride and fithing spirit",
         "sousTitre": "A new lease of life for rugby league in the region, with a desire to develop.",
-        "entrainements": {
-            "titre": "Training sessions",
-            "texte1": "Every wednesday — 7:00pm - 9:00pm",
-            "texte2": "Every friday — 7:00pm - 9:00pm",
-            "texte3": "Avenue Abbé Cestac, 64600 ANGLET"
-        },
-        "recrutement": {
-            "titre": "Recruitment",
-            "texte1": "Senior team",
-            "texte2": "From 18 years old"
-        },
-        "partenaires": {
-            "titre": "Partners",
-            "texte1": "Support the project",
-            "texte2": "Sponsorship and patronage"
-        },
         "dernierMatch": {
             "titre": "Last match",
             "victoire": "Victory",
             "defaite": "Defeat",
-            "dateLieu": "November 15 — Away",
+            "dateLieu": "November 29 — St Pée sur Nivelle",
             "resume": "Match summary →"
         },
         "prochainsMatchs": {
             "titre": "Next matches",
-            "dateLieu1": "November 29 — St Pée sur Nivelle",
-            "dateLieu2": "December 13 — Biarritz"
+            "dateLieu1": "December 13 — Biarritz",
+            "dateLieu2": "January 17 — Away"
         },
         "reseaux": {
             "titre": "Follow us",
@@ -140,6 +124,11 @@
         "penalites": "penalty goals",
         "drop": "drop goal",
         "affiche": "Poster : Jérôme Pradet",
-        "affiches": "Posters : Jérôme Pradet"
+        "affiches": "Posters : Jérôme Pradet",
+        "onglets": {
+            "resume": "Summary",
+            "commentaires": "Comments"
+        },
+        "commentairesACompleter": "The match commentary will be added here."
     }
 }
